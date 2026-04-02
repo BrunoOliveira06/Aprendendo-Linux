@@ -1,0 +1,7 @@
+ls = Irá listar todos os arquivos e diretórios dentro do diretório atual
+pwd = Irá retornar o diretório atual
+cd "diretórioDeDestino" = Irá redirecionar você para o diretório indicado, caso vc indique ".." ele retorna um diretório, caso vc use somente o comando sem indicar nada, ele te leva para a pasta do usuário
+mkdir "nomeNovoDiretório" = Irá criar um diretório na pasta atual
+rm "arquivoParaDeletar" = Irá deletar o arquivo indicado
+touch "novoArquivo" = Irá criar um arquivo vazio
+cat "arquivo" = Irá devolver o conteúdo de dentro do arquivo
