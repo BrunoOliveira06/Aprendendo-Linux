@@ -5,3 +5,16 @@ mkdir "nomeNovoDiretório" = Irá criar um diretório na pasta atual
 rm "arquivoParaDeletar" = Irá deletar o arquivo indicado
 touch "novoArquivo" = Irá criar um arquivo vazio
 cat "arquivo" = Irá devolver o conteúdo de dentro do arquivo
+top = gerenciador de tarefas
+sudo = "super user do" comando para ter privilégios de administrador
+sudo -i = Cria uma sessão de shell como superusuário
+
+NOTE: O comando sudo, sem criar a sessão, é como se ele funcionasse num shell externo, então, não podemos usar todos comandos
+usando um simples "sudo" antes dele, as vezes você terá que criar uma sessão shell para não ser limitado
+
+cp = copiar arquivo
+mv = mover arquivo, pode ser usado para renomear um diretorio
+
+NOTE: Sobre permissões Linux, MUITO importante no mercado de trabalho, rwx, r = Read, w = Write, x = Execute, num arquivo temos
+rwxrwxrwx, pois, temos o primeiro conjunto de letras para o User, o dono do arquivo, o segundo conjunto para o grupo do arquivo e
+o terceiro conjunto para outros
